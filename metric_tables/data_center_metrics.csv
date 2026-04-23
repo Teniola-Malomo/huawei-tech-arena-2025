@@ -1,0 +1,5 @@
+Data Center ID,Total Capacity (units),Current Utilization (%),Available Capacity (units),Energy Cost ($/kWh),Total Energy Consumption (kWh),Operational Cost ($/hour),Number of Active Servers,Average Server Age (time steps),Average Failure Rate (%),Average Maintenance Cost ($),Current Demand (units),Latency Level (ms)
+DC1,25245,0.0,25245,0.25,0.0,0.0,0,0.0,0.0,0.0,0,low
+DC2,15300,0.0,15300,0.35,0.0,0.0,0,0.0,0.0,0.0,0,medium
+DC3,7020,0.0,7020,0.65,0.0,0.0,0,0.0,0.0,0.0,0,high
+DC4,8280,0.0,8280,0.75,0.0,0.0,0,0.0,0.0,0.0,0,high
